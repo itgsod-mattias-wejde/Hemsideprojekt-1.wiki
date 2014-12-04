@@ -14,3 +14,10 @@ Hemsidan kommer att användas av hungriga turister som ankommer med båt och tr�
 Besökarna har en gemensam smak av måltider med inspiration av hav och vatten, och därav kommer besökarna ha en gemensam baktanke om att äta maträtter av samma tema.
 Självklart söker alla besökare efter någonting att mätta magen med, så alla som besöker hemsidan kommer att smidigt och enkelt kunna se vad restaurangen erbjuder för att få en ide om att de ska välja just denna resturang. 
 
+Våran kund Erik som är 22 år, har beslutat sig för att besöka Tranan efter att ha hört om restaurangen från sina vänner. Erik tänkte även ta med sin partner Eva, som han lever tillsammans med i en tvåa på Södermalm. De äger en hund som heter: Herr Glad, som alltid väcker paret på Morgonen då solen åker in genom fönstret. 
+När Erik inte jobbar som lärare så spelar han gärna Faggot på sin fritid, eller lirar diverse spel med sina vänner över nätet eller i person. Erik har genom sitt liv alltid haft en förkärlek till båtar, men har inte kunnat äga en egen på grund av det illa boendeläget.
+
+Erik vill då berätta för Eva vilken resturang de ska gå på genom att surfa in på Tranans hemsida. Där ska han även visa vilka maträtter som finns, var restaurangen ligger, hitta öppettider för Tranan samt lyckas lista ut hur man tar sig dit och även visa bilder från restaurangens utsikt och läge för Eva.
+
+
+
