@@ -21,3 +21,4 @@ Erik vill då berätta för Eva vilken resturang de ska gå på genom att surfa 
 
 ###Framsida för tranan
 ![Framsida för Tranan](http://i1315.photobucket.com/albums/t588/Granatpojken/Scan_zps53250887.jpeg)
+###Tranans logo ![](http://i1315.photobucket.com/albums/t588/Granatpojken/Tranan_zpsb1dc64e8.png)
