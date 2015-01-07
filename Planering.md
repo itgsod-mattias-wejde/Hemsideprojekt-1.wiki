@@ -19,4 +19,3 @@ När Erik inte jobbar som lärare så spelar han gärna Faggot på sin fritid, e
 
 Erik vill då berätta för Eva vilken resturang de ska gå på genom att surfa in på Tranans hemsida. Där ska han även visa vilka maträtter som finns, var restaurangen ligger, hitta öppettider för Tranan samt lyckas lista ut hur man tar sig dit och även visa bilder från restaurangens utsikt och läge för Eva.
 
-![Planering över hemsidans framsida](http://tinyurl.com/lf45pgg)
