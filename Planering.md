@@ -1,4 +1,4 @@
-# Planering för resturang Tranan
+ Planering för resturang Tranan
 ### 1.1
 Tranan är en resturang som ligger nere vid Stockholms marina, precis utanför stadens kust, vilket resulterar med en fin utsikt över vattnet. Bredvid marinan passerar en massa sjöfarts trafik som både kommer med last från andra länder, men också kryssningsfartyg som varigt ute på resa över dagen. 
 
@@ -19,3 +19,4 @@ När Erik inte jobbar som lärare så spelar han gärna Faggot på sin fritid, e
 
 Erik vill då berätta för Eva vilken resturang de ska gå på genom att surfa in på Tranans hemsida. Där ska han även visa vilka maträtter som finns, var restaurangen ligger, hitta öppettider för Tranan samt lyckas lista ut hur man tar sig dit och även visa bilder från restaurangens utsikt och läge för Eva.
 
+![Tranans framsida](http://s1315.photobucket.com/user/Granatpojken/media/Scan_zps53250887.jpeg.html?o=0)#
